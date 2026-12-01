@@ -2,7 +2,15 @@
 
 A CRUD web app (PHP + MySQL backend, JavaScript frontend) built by a team using Git, GitHub and VS Code.
 
+<<<<<<< HEAD
 Team motto: Build together, succeed together.
+=======
+Team mottos:
+- Capoy: Clean code, smooth merges, zero chaos.
+- Caporal: We fork the problems, merge the talent, and ship the future.
+- Cosme: If it isn't tested, it isn't done.
+- Cruz: Learn together, build together, succeed together.
+>>>>>>> main
 
 ## Team
 
