@@ -2,7 +2,7 @@
 
 A CRUD web app (PHP + MySQL backend, JavaScript frontend) built by a team using Git, GitHub and VS Code.
 
-Team motto: Learn together, build together, succeed together.
+Team motto: TBD
 
 ## Team
 
