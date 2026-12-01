@@ -5,7 +5,7 @@ A CRUD web app (PHP + MySQL backend, JavaScript frontend) built by a team using 
 Team mottos:
 - Capoy: Clean code, smooth merges, zero chaos.
 - Caporal: We fork the problems, merge the talent, and ship the future.
-- Cosme: If it isn't tested, it isn't done.
+- Cosme: Synced locally, scaling globally.
 - Cruz: Learn together, build together, succeed together.
 
 ## Team
