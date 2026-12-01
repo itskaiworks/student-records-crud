@@ -63,7 +63,7 @@ async function renderTable(search = "") {
     }
   } catch (error) {
     students = [];
-    renderEmptyRow("No records yet");
+    renderEmptyRow("Unable to load records");
     console.error("Error rendering student table:", error);
   }
 }
