@@ -1,8 +1,9 @@
 USE student_records;
 
 INSERT INTO students (name, course, year_level) VALUES
-  ('Ana Santos', 'BSIT', 2),
-  ('Ben Reyes', 'BSCS', 1),
-  ('Carla Mendoza', 'BSIT', 3),
-  ('Diego O''Brien', 'BSIS', 4),
-  ('Elaine Cruz', 'BSCS', 5);
+  ('CAPORAL, JAMES MARION  D', 'BSIT', 2),
+  ('CAPOY, ANDREI  C.', 'BSCS', 1),
+  ('COSINO, MIKAELA PRINCESS  I.', 'BSIT', 3),
+  ('COSME, LIURI LIEN  P.', 'BSIS', 4),
+  ('CRUZ, KIMJASPER  T.', 'BSCS', 5),
+  ('DE LEON, KIAN ALTANO  M..', 'BSCS', 5);
