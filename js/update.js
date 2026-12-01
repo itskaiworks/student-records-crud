@@ -54,3 +54,9 @@ async function updateStudent(id, data) {
         return { success: false, message };
     }
 }
+
+// Cancel leaves edit mode. resetForm() clears the fields and #student-id,
+// puts the button back to "Add Student" and hides Cancel again.
+document.getElementById("cancel-btn").addEventListener("click", () => {
+    resetForm();
+});
