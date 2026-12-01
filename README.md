@@ -1,4 +1,4 @@
-# Student Records Manager
+# Student Records CRUD
 
 A CRUD web app (PHP + MySQL backend, JavaScript frontend) built by a team using Git, GitHub and VS Code.
 
