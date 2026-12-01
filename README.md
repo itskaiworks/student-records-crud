@@ -2,7 +2,7 @@
 
 A CRUD web app (PHP + MySQL backend, JavaScript frontend) built by a team using Git, GitHub and VS Code.
 
-Team motto: We fork the problems, merge the talent, and ship the future
+Team motto: Synced locally, scaling globally.
 
 ## Team
 
