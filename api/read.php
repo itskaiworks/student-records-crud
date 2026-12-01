@@ -2,10 +2,9 @@
 // Member 3: Read feature
 require_once '../config/db.php';
 
-// TODO: allow GET only, read optional search parameter,
+
 // SELECT students from the database, sort by name,
 // then respond([...], 200).
-require_once '../config/db.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
     respond(['success' => false, 'message' => 'Method not allowed'], 405);
